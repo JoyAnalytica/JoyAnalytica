@@ -11,7 +11,7 @@
       <sub><a href="YOUR_MODERN_AI_LINK_HERE">Verify</a></sub>
     </td>
     <td align="center">
-      <img width="170" height="170" alt="Claude 101 Badge" src="এখানে_CLAUDE_101_ছবির_লিংক_বসিয়ে_দিন" /><br/>
+      <img width="170" height="170" alt="Claude 101 Badge" src=""C:\TATA COMPANY CERFIFICAT\claude-academy-badge-claude-101.pdf"" /><br/>
       <sub><a href="https://academy.claude.com/badges/7636be95-563d-46c1-bc46-3fb47e7de16b">Badge</a> · <a href="https://academy.claude.com/verify/4dbbacbcbaff28402bfd0f0d49297bcd">Verify</a></sub>
     </td>
   </tr>
