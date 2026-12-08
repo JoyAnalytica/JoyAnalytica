@@ -10,7 +10,7 @@
     </td>
     <td align="center">
       <a href="https://academy.claude.com/badges/7636be95-563d-46c1-bc46-3fb47e7de16b" target="_blank">
-        <img width="170" height="170" alt="Claude 101 Badge" src="PASTE_CLAUDE_101_GITHUB_IMAGE_URL_HERE" />
+        <img width="170" height="170" alt="Claude 101 Badge" src=""C:\Users\user\Downloads\Code_Generated_Image.png"" />
       </a><br/>
       <sub><a href="https://academy.claude.com/badges/7636be95-563d-46c1-bc46-3fb47e7de16b">Badge</a> · <a href="https://academy.claude.com/verify/4dbbacbcbaff28402bfd0f0d49297bcd">Verify</a></sub>
     </td>
