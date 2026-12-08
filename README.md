@@ -29,7 +29,7 @@
 | :--- | :--- | :--- | :--- |
 | Data Analytics Essentials | Cisco Networking Academy | 30 Oct 2026 | [Credly Badge](https://www.credly.com/earner/earned/share/82db5a20-09d2-4b1e-851e-fbb19c13eb41) · [Certificate](https://www.netacad.com/certificates/?issuanceId=3bbae262-990c-4315-8bf6-f9bea79ab699) |
 | Data Visualisation: Empowering Business with Effective Insights | Tata (via Forage) | 17 Feb 2026 | [Verify on Forage](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_698f33bb77f6324da6810fc8_1793333914563_completion_certificate.pdf) |
-| Introduction to Modern AI | Cisco Networking Academy | 24 Nov 2026 | [Verify Credential](YOUR_MODERN_AI_LINK_HERE) |
+| Introduction to Modern AI | Cisco Networking Academy | 24 Nov 2026 | [Verify Credential]([YOUR_MODERN_AI_LINK_HERE](https://www.netacad.com/certificates/?issuanceId=337d3fe1-dcf9-4975-83b9-6e3d3bcb58ef)) |
 
 
 ## 📊 Featured Projects
