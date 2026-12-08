@@ -1,5 +1,3 @@
-## 🎓 Certifications & Badges
-
 
 ## 🛠️ Skills
 
