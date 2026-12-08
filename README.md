@@ -1,3 +1,4 @@
+<img width="223" height="241" alt="claude_101_resized_223x241" src="https://github.com/user-attachments/assets/8a6170b1-e0a6-4259-a0dd-7751b333f0c8" />
 
 ## 🎓 Certifications & Badges
 
