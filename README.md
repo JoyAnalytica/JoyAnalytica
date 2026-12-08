@@ -1,5 +1,5 @@
 
-## 🛠️ Skills & Expertise
+                                                    ## 🛠️ Skills & Expertise
 
 ### 📊 Data Analytics
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
@@ -18,7 +18,7 @@
 ![Predictive Analytics](https://img.shields.io/badge/Predictive_Analytics-4682B4?style=for-the-badge)
 
 
-## 🎓 Certifications & Badges
+                                                 ## 🎓 Certifications & Badges
 
 <table>
   <tr>
@@ -50,7 +50,7 @@
 | Introduction to Modern AI | Cisco Networking Academy | 24 Nov 2026 | [Verify Credential](https://www.netacad.com/certificates/?issuanceId=337d3fe1-dcf9-4975-83b9-6e3d3bcb58ef) |
 
 
-## 📊 Featured Projects
+                                                       ## 📊 Featured Projects
 
 - [Restaurant Sales Analytics](https://github.com/JoyAnalytica/restaurant-Sales-analytics)
 - [Amazon Super Sales](https://github.com/JoyAnalytica/Amazon-Super-Sales)
