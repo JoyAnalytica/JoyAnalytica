@@ -1,4 +1,5 @@
-![Uploading introduction-to-modern-ai.png…]()
+<img width="186" height="186" alt="introduction-to-modern-ai" src="https://github.com/user-attachments/assets/8d5e58e9-6fc2-4b60-9ff9-b15608da9445" />
+
 ## 🎓 Certifications & Badges
 
 <table>
