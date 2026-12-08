@@ -1,4 +1,22 @@
 
+## 🛠️ Skills & Expertise
+
+### 📊 Data Analytics
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 🤖 Machine Learning & Artificial Intelligence
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
+
+### 📈 Advanced Analytics
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-2E8B57?style=for-the-badge)
+![Time Series Analysis](https://img.shields.io/badge/Time_Series_Analysis-8A2BE2?style=for-the-badge)
+![Predictive Analytics](https://img.shields.io/badge/Predictive_Analytics-4682B4?style=for-the-badge)
+
 
 ## 🎓 Certifications & Badges
 
