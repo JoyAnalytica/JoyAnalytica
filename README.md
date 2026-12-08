@@ -1,3 +1,4 @@
+<img width="3300" height="2417" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/71eb1e3d-ec49-4fa3-bc32-23968ec617ed" />
 ## 🎓 Certifications & Badges
 
 <table>
