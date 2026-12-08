@@ -1,3 +1,4 @@
+![Uploading introduction-to-modern-ai.png…]()
 ## 🎓 Certifications & Badges
 
 <table>
