@@ -9,10 +9,6 @@
       <sub><a href="https://www.credly.com/earner/earned/share/82db5a20-09d2-4b1e-851e-fbb19c13eb41">Credly</a> · <a href="https://www.netacad.com/certificates/?issuanceId=3bbae262-990c-4315-8bf6-f9bea79ab699">Cert</a></sub>
     </td>
     <td align="center">
-      <img width="170" height="170" alt="Cisco Introduction to Modern AI" src="এখানে_MODERN_AI_ছবির_লিংক_বসিয়ে_দিন" /><br/>
-      <sub><a href="YOUR_MODERN_AI_LINK_HERE">Verify</a></sub>
-    </td>
-    <td align="center">
       <a href="https://academy.claude.com/badges/7636be95-563d-46c1-bc46-3fb47e7de16b" target="_blank">
         <img width="170" height="170" alt="Claude 101 Badge" src="PASTE_CLAUDE_101_GITHUB_IMAGE_URL_HERE" />
       </a><br/>
