@@ -12,7 +12,7 @@
     </td>
     <td align="center">
       <a href="https://www.credly.com/badges/9aaa17c9-fd93-437b-83e3-875eb8768cfc" target="_blank">
-        <img width="170" height="170" alt="Cisco Introduction to Modern AI" src="PASTE_MODERN_AI_GITHUB_IMAGE_URL_HERE" />
+        <img width="186" height="186" alt="introduction-to-modern-ai" src="https://github.com/user-attachments/assets/8d5e58e9-6fc2-4b60-9ff9-b15608da9445" />
       </a><br/>
       <sub><a href="https://www.credly.com/badges/9aaa17c9-fd93-437b-83e3-875eb8768cfc">Credly</a> · <a href="https://www.credly.com/badges/9aaa17c9-fd93-437b-83e3-875eb8768cfc">Verify</a></sub>
     </td>
