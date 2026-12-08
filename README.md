@@ -3,7 +3,12 @@
 
 <p>
   <img width="170" height="170" alt="Cisco Data Analytics Essentials" src="https://github.com/user-attachments/assets/652c7696-40dd-4675-879e-4c7de860dc67" />
+  &nbsp;&nbsp;
   <img width="170" height="170" alt="Cisco Introduction to Modern AI" src="PASTE_MODERN_AI_BADGE_IMAGE_URL_HERE" />
+  &nbsp;&nbsp;
+  <a href="https://academy.claude.com/badges/7636be95-563d-46c1-bc46-3fb47e7de16b" target="_blank">
+    <img width="170" height="170" alt="Claude 101 Badge" src="PASTE_CLAUDE_101_BADGE_IMAGE_URL_HERE" />
+  </a>
 </p>
 
 | Certificate / Badge | Issuer | Date | Verify |
