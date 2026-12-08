@@ -1,10 +1,12 @@
-<h1 align="center">Hi, I'm Joy Chandra 👋</h1>
-<h3 align="center">Aspiring Data Analyst | Dhaka, Bangladesh</h3>
+## 🎓 Certifications & Badges
 
-<p align="center">
-  Turning data into actionable insights using Python, SQL, Excel & Power BI
+<p>
+  <img width="170" height="170" alt="Cisco Data Analytics Essentials" src="https://github.com/user-attachments/assets/652c7696-40dd-4675-879e-4c7de860dc67" />
+  &nbsp;&nbsp;
+  <img width="170" height="170" alt="Cisco Introduction to Modern AI" src="এখানে_MODERN_AI_ছবির_লিংক_দিন" />
+  &nbsp;&nbsp;
+  <img width="170" height="170" alt="Claude 101 Badge" src="এখানে_CLAUDE_101_ছবির_লিংক_দিন" />
 </p>
-
 ---
 
 ## 🛠️ Skills
